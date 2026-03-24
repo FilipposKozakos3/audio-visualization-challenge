@@ -47,18 +47,6 @@ function App() {
 
   return (
     <div className="app" style={{ backgroundColor: BACKGROUND_COLOR }}>
-      <h1
-        style={{
-          color: 'white',
-          textAlign: 'center',
-          fontFamily: 'sans-serif',
-          fontSize: '20px',
-          marginBottom: '12px',
-          letterSpacing: '0.08em',
-        }}
-      >
-        VOICE POWERED RONALDO
-      </h1>
 
       <div
         className="visualizer-container"
